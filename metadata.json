@@ -1,0 +1,8 @@
+{
+  "name": "Toblerone — Swiss Triangular Chocolate Experience",
+  "description": "Six iconic Toblerone flavours in real-time 3D. Explore every triangular peak, flip into Swiss honey & almond nougat craft, and build your custom 3-bar pack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
